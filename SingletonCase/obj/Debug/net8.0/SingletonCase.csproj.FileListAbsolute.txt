@@ -1,0 +1,14 @@
+D:\KULIAH TELKOM\ASPRAK IF\REKRUITASI SEM 8\KPL\SingletonCase\bin\Debug\net8.0\SingletonCase.exe
+D:\KULIAH TELKOM\ASPRAK IF\REKRUITASI SEM 8\KPL\SingletonCase\bin\Debug\net8.0\SingletonCase.deps.json
+D:\KULIAH TELKOM\ASPRAK IF\REKRUITASI SEM 8\KPL\SingletonCase\bin\Debug\net8.0\SingletonCase.runtimeconfig.json
+D:\KULIAH TELKOM\ASPRAK IF\REKRUITASI SEM 8\KPL\SingletonCase\bin\Debug\net8.0\SingletonCase.dll
+D:\KULIAH TELKOM\ASPRAK IF\REKRUITASI SEM 8\KPL\SingletonCase\bin\Debug\net8.0\SingletonCase.pdb
+D:\KULIAH TELKOM\ASPRAK IF\REKRUITASI SEM 8\KPL\SingletonCase\obj\Debug\net8.0\SingletonCase.GeneratedMSBuildEditorConfig.editorconfig
+D:\KULIAH TELKOM\ASPRAK IF\REKRUITASI SEM 8\KPL\SingletonCase\obj\Debug\net8.0\SingletonCase.AssemblyInfoInputs.cache
+D:\KULIAH TELKOM\ASPRAK IF\REKRUITASI SEM 8\KPL\SingletonCase\obj\Debug\net8.0\SingletonCase.AssemblyInfo.cs
+D:\KULIAH TELKOM\ASPRAK IF\REKRUITASI SEM 8\KPL\SingletonCase\obj\Debug\net8.0\SingletonCase.csproj.CoreCompileInputs.cache
+D:\KULIAH TELKOM\ASPRAK IF\REKRUITASI SEM 8\KPL\SingletonCase\obj\Debug\net8.0\SingletonCase.dll
+D:\KULIAH TELKOM\ASPRAK IF\REKRUITASI SEM 8\KPL\SingletonCase\obj\Debug\net8.0\refint\SingletonCase.dll
+D:\KULIAH TELKOM\ASPRAK IF\REKRUITASI SEM 8\KPL\SingletonCase\obj\Debug\net8.0\SingletonCase.pdb
+D:\KULIAH TELKOM\ASPRAK IF\REKRUITASI SEM 8\KPL\SingletonCase\obj\Debug\net8.0\SingletonCase.genruntimeconfig.cache
+D:\KULIAH TELKOM\ASPRAK IF\REKRUITASI SEM 8\KPL\SingletonCase\obj\Debug\net8.0\ref\SingletonCase.dll

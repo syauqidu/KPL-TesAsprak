@@ -1,0 +1,14 @@
+[
+  {
+    "Id": 1,
+    "Nama": "Batman",
+    "Umur": 42,
+    "Jurusan": "Superhero"
+  },
+  {
+    "Id": 2,
+    "Nama": "Fin McMissle",
+    "Umur": 47,
+    "Jurusan": "Agen Rahasia"
+  }
+]

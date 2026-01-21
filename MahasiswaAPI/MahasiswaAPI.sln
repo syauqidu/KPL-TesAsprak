@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34701.34
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MahasiswaAPI", "MahasiswaAPI.csproj", "{FA6721E8-A141-45C1-8BCF-094CC0521460}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SingletonCase", "..\SingletonCase\SingletonCase.csproj", "{B5F16D05-5A49-4B8D-A68F-D94289B2EFED}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FA6721E8-A141-45C1-8BCF-094CC0521460}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FA6721E8-A141-45C1-8BCF-094CC0521460}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FA6721E8-A141-45C1-8BCF-094CC0521460}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FA6721E8-A141-45C1-8BCF-094CC0521460}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B5F16D05-5A49-4B8D-A68F-D94289B2EFED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B5F16D05-5A49-4B8D-A68F-D94289B2EFED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B5F16D05-5A49-4B8D-A68F-D94289B2EFED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B5F16D05-5A49-4B8D-A68F-D94289B2EFED}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {337FB921-D97F-49D0-99B1-D5C5BFFD8BC1}
+	EndGlobalSection
+EndGlobal
